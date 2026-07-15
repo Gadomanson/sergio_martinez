@@ -53,6 +53,6 @@ English: Professional working proficiency
 
 ## Contact
 
-- Portfolio: sergiomartinezseo.com
-- LinkedIn: ADD-YOUR-LINKEDIN-URL
-- Email: ADD-YOUR-PROFESSIONAL-EMAIL
+- Portfolio: [sergiomartinezseo.com](https://sergiomartinezseo.com/)
+- LinkedIn: [https://www.linkedin.com/in/sergio-martinez-30329a85/](https://www.linkedin.com/in/sergio-martinez-30329a85/?skipRedirect=true)
+- Email: eea.manager@gmail.com
